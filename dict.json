@@ -105507,7 +105507,7 @@
         {
             "lemma": "ibaapisiili",
             "definition": ["to be friendly to;friend"],
-            "class": "-LI/CHA-",
+            "class": "-LI/CHA-;CHA-",
             "principalPart": "ibaapisiichi, ibaapisiihili, ibaapisiihachi",
             "derivation": "[poss. ibaa- /pisi-li]",
             "notes": "nan",
@@ -105638,15 +105638,19 @@
         },
         {
             "lemma": "ibahlo",
-            "definition": ["to be younger (of kin);younger sibling of the same sex, younger brother or sister"],
-            "class": "CHA-",
-            "principalPart": "nan",
+            "definition": ["to be younger (of kin);younger sibling of the same sex, younger brother or sister;to be younger than someone"],
+            "class": "CHA-;CHA-;-LI/CHA-",
+            "principalPart": "[cannot inflect with either possessor prefix (e.g. chaholba or aⁿholba) to refer to a picture one owns (alienable possession)] ",
             "derivation": "nan",
             "notes": "nan",
             "sentences": [
                 {
                     "alabama-example": "Ana Maaɬan ibahlo.",
                     "english-translation": "I am Martha's younger sister."
+                },
+                {
+                    "alabama-example": "Ana chibaaloli.",
+                    "english-translation": "I'm younger than you."
                 }
             ],
             "relatedTerms": [],
@@ -115458,7 +115462,7 @@
         {
             "lemma": "imapahchachi",
             "definition": ["to shade, cover with an awning; one's shadow"],
-            "class": "-LI/AM-",
+            "class": "-LI/AM-;AM-p",
             "principalPart": "nan",
             "derivation": "[im- /apahcha-chi\u2081]",
             "notes": "nan",
@@ -115806,9 +115810,9 @@
             "lemma": "imayitika",
             "definition": ["to interpret for, translate for someone; interpreter, translator"],
             "class": "-LI/AM-",
-            "principalPart": "nan",
+            "principalPart": "imayitikatiska, imayitikatilka, imayitikataska",
             "derivation": "[im- /ayitika]",
-            "notes": "nan",
+            "notes": "Var: iyyitika, imiyyatìika",
             "sentences": [
                 {
                     "alabama-example": "Ayyatiika.",
@@ -116359,7 +116363,7 @@
         {
             "lemma": "imìisa",
             "definition": ["to stay with (of more than one);to have for relatives or as part of the body (have an inalienable possession)"],
-            "class": "-LI/AM-",
+            "class": "-LI/AM-;3/AM-",
             "principalPart": "-, imìisatilka, imìisataska",
             "derivation": "[im- /(i)sa]",
             "notes": "nan",
@@ -116367,6 +116371,10 @@
                 {
                     "alabama-example": "Amìistaskaaho.",
                     "english-translation": "Y'all will stay with me."
+                },
+                {
+                    "alabama-example": "Chafalakchi amìisahchi.",
+                    "english-translation": "I have wings."
                 }
             ],
             "relatedTerms": [],
@@ -116530,8 +116538,8 @@
         {
             "lemma": "imilaapalàali",
             "definition": ["to be angry at, mad at;to get angry at, get mad at"],
-            "class": "CHA-/AM-",
-            "principalPart": "nan",
+            "class": "CHA-/AM-;-LI/AM-",
+            "principalPart": "imilaapalàachi, imilaapalàahili, imilaapalàahachi",
             "derivation": "[im- /ilaapalàa-li]",
             "notes": "nan",
             "sentences": [
@@ -117358,14 +117366,18 @@
         {
             "lemma": "immooli",
             "definition": ["to be ready for;to be right, correct;to get ready for"],
-            "class": "AM-/3",
-            "principalPart": "nan",
+            "class": "AM-/3;;-LI/AM-",
+            "principalPart": "immoochi, immoohili, immoohachi",
             "derivation": "[poss. im- /ma-ooli]",
             "notes": "nan",
             "sentences": [
                 {
                     "alabama-example": "Snon ammoolo.",
                     "english-translation": "I'm ready for you (a doctor might say)."
+                },
+                {
+                    "alabama-example": "Immòolilok aalokòolifon aɬɬaliti.",
+                    "english-translation": "I got myself ready and went to church."
                 }
             ],
             "relatedTerms": [
@@ -118147,7 +118159,7 @@
         {
             "lemma": "impatnahòoba",
             "definition": ["changing partners dance;to commit adultery with someone's spouse, cheat on someone with his or her spouse"],
-            "class": "nan",
+            "class": ";-LI/AM-",
             "principalPart": "nan",
             "derivation": "[/patna /hòoba]",
             "notes": "nan",
@@ -118832,8 +118844,8 @@
         },
         {
             "lemma": "inchampoli",
-            "definition": ["to have (food) taste good to one;to like the taste of;to have diabetes"],
-            "class": "3/AM-",
+            "definition": ["to have (food) taste good to one;to like the taste of;to have diabetes;sweetheart"],
+            "class": "3/AM-;;AM-",
             "principalPart": "nan",
             "derivation": "[im- /champoli]",
             "notes": "nan",
@@ -118841,6 +118853,10 @@
                 {
                     "alabama-example": "Paspaya anchampolo.",
                     "english-translation": "The bread tastes good to me."
+                },
+                {
+                    "alabama-example": "Anchampolihchi.",
+                    "english-translation": " have diabetes."
                 }
             ],
             "relatedTerms": [
@@ -119142,7 +119158,7 @@
         {
             "lemma": "inchokòoli",
             "definition": ["base, support, fulcrum, house blocks, foundation, blocks to keep a car from rolling;to sit by"],
-            "class": "nan",
+            "class": ";-LI/AM-",
             "principalPart": "nan",
             "derivation": "[im- /chokoo-li]",
             "notes": "nan",
@@ -119358,7 +119374,7 @@
         {
             "lemma": "iⁿfayli",
             "definition": ["to let, allow to do, give (someone) leave;to convey over to;to heal (of one's body), knit (of one's bones)"],
-            "class": "-LI/AM-",
+            "class": "-LI/AM-;;3/AM-",
             "principalPart": "iⁿfaychi, iⁿfayhili, iⁿfayhachi",
             "derivation": "[im- /fay-li]",
             "notes": "nan",
@@ -119642,8 +119658,8 @@
         {
             "lemma": "iⁿhalatka",
             "definition": ["to get a cramp in a specific muscle;to pull (the trigger of a gun);to milk (a cow)"],
-            "class": "3/AM-",
-            "principalPart": "nan",
+            "class": "3/AM-;-LI/3",
+            "principalPart": "iⁿhalatiska, iⁿhalatilka, iⁿhalataska",
             "derivation": "[im- /halat-ka\u2081]",
             "notes": "nan",
             "sentences": [
@@ -120880,7 +120896,7 @@
         {
             "lemma": "iⁿɬakhani",
             "definition": ["to bleed;to bleed from (a body part)"],
-            "class": "AM-",
+            "class": "AM-;3/AM-",
             "principalPart": "nan",
             "derivation": "[im- /ɬakhani]",
             "notes": "nan",
@@ -120888,6 +120904,10 @@
                 {
                     "alabama-example": "Aⁿɬakhano.",
                     "english-translation": "I'm bleeding."
+                },
+                {
+                    "alabama-example": "Chalbik aⁿɬakhano.",
+                    "english-translation": "My hand is bleeding."
                 }
             ],
             "relatedTerms": [
@@ -121383,7 +121403,7 @@
         {
             "lemma": "innakaaɬa",
             "definition": ["to lose (something), have something get lost (of one);to lose weight"],
-            "class": "3/AM-",
+            "class": "3/AM-;AM-",
             "principalPart": "nan",
             "derivation": "[im- /nakaɬa]",
             "notes": "nan",
@@ -121391,6 +121411,10 @@
                 {
                     "alabama-example": "Hini nakaɬaachok innakáaɬan yóosbok áayat yáaliyon...",
                     "english-translation": "He lost his way and it got lost on him and he was lost and he was wandering around here."
+                },
+                {
+                    "alabama-example": "Chinnakaaɬahchoolikáhmo chichipíiⁿlàaso.",
+                    "english-translation": "You must have lost weight, you're smaller."
                 }
             ],
             "relatedTerms": [
@@ -122409,14 +122433,18 @@
         {
             "lemma": "iⁿsobotlichi",
             "definition": ["to pass gas;to smoke out (something such as bees from a tree or person from a burning house);to smoke (meat)"],
-            "class": "AM-",
-            "principalPart": "nan",
+            "class": "AM-;-LI/AM-",
+            "principalPart": "iⁿsobotchichi, iⁿsobothilichi, iⁿsobothachichi",
             "derivation": "[im- /sobot-li-chi\u2081]",
             "notes": "nan",
             "sentences": [
                 {
                     "alabama-example": "Tótchìinan iⁿsobotlichili.",
                     "english-translation": "I smoked the bacon."
+                },
+                {
+                    "alabama-example": "Chokfin iⁿsobotlichi",
+                    "english-translation": "He smoked the rabbit out (of his hole)"
                 }
             ],
             "relatedTerms": [
@@ -122794,7 +122822,7 @@
         {
             "lemma": "intáɬɬa",
             "definition": ["to be opposite, across from, on the other side of;to be partners with, be buddies with;partner (on a job) forming a team working together"],
-            "class": "-LI/AM-",
+            "class": "-LI/AM-;;AM-",
             "principalPart": "intáɬɬatiska, intáɬɬatilka, intáɬɬataska",
             "derivation": "[im- /táɬɬa]",
             "notes": "nan",
@@ -122802,6 +122830,10 @@
                 {
                     "alabama-example": "Táɬɬon chókkòolo.",
                     "english-translation": "He's sitting opposite."
+                },
+                {
+                    "alabama-example": "Anok antáɬɬamok chìli",
+                    "english-translation": "Are you my partner?"
                 }
             ],
             "relatedTerms": [
@@ -123104,7 +123136,7 @@
         {
             "lemma": "intohno",
             "definition": ["to work, be employed;to work oneself compulsively"],
-            "class": "-LI",
+            "class": "-LI;CHA-",
             "principalPart": "intochihno, intolihno, intohachihno",
             "derivation": "[prob. \u00a0im- /tohno or ilt- /tohno]",
             "notes": "nan",
@@ -123112,6 +123144,10 @@
                 {
                     "alabama-example": "Intoonáoⁿsiima.",
                     "english-translation": "He's willing to work."
+                },
+                {
+                    "alabama-example": "Chiltòonòo.",
+                    "english-translation": "You worked yourself too hard."
                 }
             ],
             "relatedTerms": [
