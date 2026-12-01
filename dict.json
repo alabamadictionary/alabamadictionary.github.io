@@ -5203,8 +5203,8 @@
         },
         {
             "lemma": "haktiimochi",
-            "definition": ["to talk or walk in one's sleep;to make someone sleepwalk"],
-            "class": "Other Verb",
+            "definition": ["to talk or walk in one's sleep;to make someone sleepwalk;sleepwalker"],
+            "class": "CHA-;;",
             "principalPart": "nan",
             "derivation": "nan",
             "notes": "nan",
@@ -5314,7 +5314,7 @@
         {
             "lemma": "halatka",
             "definition": ["to grab, hold, catch, pull (one object);to cramp up, get cramps, have muscle spasms"],
-            "class": "-LI/CHA-",
+            "class": "-LI/CHA-;CHA-",
             "principalPart": "halatiska, halatilka, halataska",
             "derivation": "[/halat-ka\u2081]",
             "notes": "nan",
@@ -5379,7 +5379,7 @@
         {
             "lemma": "halki",
             "definition": ["wife;to be a wife to"],
-            "class": "CHA-",
+            "class": "CHA-;-LI/CHA-",
             "principalPart": "nan",
             "derivation": "nan",
             "notes": "nan",
@@ -5602,7 +5602,7 @@
         {
             "lemma": "háɬɬapka",
             "definition": ["footprint, step, track;to stub the toe"],
-            "class": "nan",
+            "class": ";CHA-",
             "principalPart": "nan",
             "derivation": "nan",
             "notes": "nan",
@@ -5690,8 +5690,8 @@
         },
         {
             "lemma": "hamohka",
-            "definition": ["worrystone, something one rubs all the time;to be rubbed, stroked"],
-            "class": "nan",
+            "definition": ["to be rubbed, stroked;worrystone, something one rubs all the time"],
+            "class": "CHA-",
             "principalPart": "nan",
             "derivation": "[/hamoh-ka\u2081]",
             "notes": "nan",
@@ -8847,7 +8847,7 @@
         },
         {
             "lemma": "hilkachi",
-            "definition": ["to feel hot, feverish;heat"],
+            "definition": ["to feel hot, feverish;heat;to be hot (as the weather, the sun, a stove)"],
             "class": "CHA-",
             "principalPart": "nan",
             "derivation": "nan",
